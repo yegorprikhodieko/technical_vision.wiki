@@ -27,7 +27,7 @@
 ---
 
 🔗 **Полезные ссылки:**  
-- [Документация](https://github.com/technical_vision/wiki) — как работают метрики.  
-- [Поддержка](https://t.me/@Egor_yego) — если что-то пошло не так.  
+- [Документация](https://github.com/yegorprikhodieko/technical_vision.wiki.git — как работают метрики.  
+- [Поддержка](https://t.me/Egor_yego) — если что-то пошло не так.  
 
 Начните прямо сейчас — отправьте фото! 🚀  
